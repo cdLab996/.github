@@ -60,11 +60,11 @@
 
 ### 🎮 Games
 
-- Baccarat: [https://t.me/cdlab_baccarat_bot](https://t.me/cdlab_baccarat_bot)
+- Baccarat: [https://bac.cdlab.workers.dev/](https://bac.cdlab.workers.dev/)
 
 ### 🔐 Password
 
-- SecureVault uses ECIES for secure and efficient file encryption and decryption: <https://securec.pages.dev/>
+- Local Encryption & Encrypted File Sharing: <https://dropply.pages.dev/>
 - Argon2id WASM Demo in Cloudflare Workers: <https://argo2id-wasm.chendi.workers.dev/>
 
 ### 🔗 URL Shortener
