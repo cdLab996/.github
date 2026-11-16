@@ -78,12 +78,40 @@
 
 ### [🧩 Lowcode](https://github.com/orgs/cdLab996/projects/1/views/1)
 
-- Vue 3: [https://lowcode-engine-demo-vue.vercel.app/](https://lowcode-engine-demo-vue.vercel.app/)
-- Vue 2.7: [https://lowcode-engine-demo-vue2-7.vercel.app/](https://lowcode-engine-demo-vue2-7.vercel.app/)
-- Vue 2.7
-  Examples: [https://lowcode-engine-demo-vue2-7-examples.vercel.app/](https://lowcode-engine-demo-vue2-7-examples.vercel.app/)
+One designer for Vue 3 and Vue 2.7 on Alibaba LowCode Engine, built from one renderer core; every package shares one version.
 
-#### 🏗️ Main
+- Source: [wuchendi/lowcode-engine-vue](https://github.com/wuchendi/lowcode-engine-vue)
+- Designer: [https://lowcode-vue.pages.dev/](https://lowcode-vue.pages.dev/) (Vue 3) · [`?vue=2`](https://lowcode-vue.pages.dev/?vue=2) (Vue 2.7)
+- Usage guide (Chinese): [https://wcd.pages.dev/posts/lowcode-engine-vue-guide/](https://wcd.pages.dev/posts/lowcode-engine-vue-guide/)
+- Write-up (Chinese): [https://wcd.pages.dev/posts/lowcode-engine-vue/](https://wcd.pages.dev/posts/lowcode-engine-vue/)
+
+| Package | Description | Latest |
+| ------- | ----------- | ------ |
+| [@cdlab996/lowcode-vue3](https://www.npmjs.com/package/@cdlab996/lowcode-vue3) | 🏗️ Renderer and designer simulator for Vue 3 | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-vue3?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-vue3) |
+| [@cdlab996/lowcode-vue2](https://www.npmjs.com/package/@cdlab996/lowcode-vue2) | 🏗️ Renderer and designer simulator for Vue 2.7 | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-vue2?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-vue2) |
+| [@cdlab996/lowcode-vue-core](https://www.npmjs.com/package/@cdlab996/lowcode-vue-core) | 🏗️ Vue-version independent core shared by both renderers | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-vue-core?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-vue-core) |
+| [@cdlab996/lowcode-engine-ext-vue](https://www.npmjs.com/package/@cdlab996/lowcode-engine-ext-vue) | 🕹️ Setters and binding dialogs adapted to Vue materials | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-engine-ext-vue?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-engine-ext-vue) |
+| [@cdlab996/lowcode-plugin-code-generator](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-code-generator) | 🧩 Designer code generation (出码) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-code-generator?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-code-generator) |
+| [@cdlab996/lowcode-plugin-vue-code-editor](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-vue-code-editor) | 🧩 Vue source panel (`setup()` and Options API) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-vue-code-editor?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-vue-code-editor) |
+| [@cdlab996/lowcode-plugin-directive-loading](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-directive-loading) | 🧩 `v-loading` directive setting | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-directive-loading?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-directive-loading) |
+| [@cdlab996/lowcode-plugin-manual](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-manual) | 🧩 User manual button | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-manual?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-manual) |
+| [@cdlab996/lowcode-plugin-set-doc-url](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-set-doc-url) | 🧩 Component documentation link | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-set-doc-url?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-set-doc-url) |
+| [@cdlab996/lowcode-code-generator](https://www.npmjs.com/package/@cdlab996/lowcode-code-generator) | 🔨 Schema → Vite + Vue 2.7 / Vue 3 project (API and CLI) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-code-generator?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-code-generator) |
+| [@cdlab996/create-lowcode](https://www.npmjs.com/package/@cdlab996/create-lowcode) | 🔨 Scaffold a material project for Vue 2.7 or Vue 3 | [![npm version](https://img.shields.io/npm/v/@cdlab996/create-lowcode?logo=npm)](https://www.npmjs.com/package/@cdlab996/create-lowcode) |
+| [@cdlab996/lowcode-material-builder](https://www.npmjs.com/package/@cdlab996/lowcode-material-builder) | 🔨 Vite-based build and dev server for materials | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-material-builder?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-material-builder) |
+| [@cdlab996/lowcode-materials-element-plus](https://www.npmjs.com/package/@cdlab996/lowcode-materials-element-plus) | 🎨 Element Plus materials (Vue 3) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-element-plus?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-element-plus) |
+| [@cdlab996/lowcode-materials-vant4](https://www.npmjs.com/package/@cdlab996/lowcode-materials-vant4) | 🎨 Vant 4 materials (Vue 3) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-vant4?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-vant4) |
+| [@cdlab996/lowcode-materials-antd-vue4](https://www.npmjs.com/package/@cdlab996/lowcode-materials-antd-vue4) | 🎨 Ant Design Vue 4 materials (Vue 3) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-antd-vue4?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-antd-vue4) |
+| [@cdlab996/lowcode-materials-element-ui](https://www.npmjs.com/package/@cdlab996/lowcode-materials-element-ui) | 🎨 Element UI materials (Vue 2.7) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-element-ui?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-element-ui) |
+| [@cdlab996/lowcode-materials-vant2](https://www.npmjs.com/package/@cdlab996/lowcode-materials-vant2) | 🎨 Vant 2 materials (Vue 2.7) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-vant2?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-vant2) |
+| [@cdlab996/lowcode-materials-antd-vue1](https://www.npmjs.com/package/@cdlab996/lowcode-materials-antd-vue1) | 🎨 Ant Design Vue 1 materials (Vue 2.7) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-materials-antd-vue1?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-materials-antd-vue1) |
+
+<details>
+<summary>Legacy packages (Vue 2.7 era, superseded by the packages above)</summary>
+
+Demos: [Vue 3](https://lowcode-engine-demo-vue.vercel.app/) · [Vue 2.7](https://lowcode-engine-demo-vue2-7.vercel.app/) · [Vue 2.7 examples](https://lowcode-engine-demo-vue2-7-examples.vercel.app/)
+
+##### 🏗️ Main
 
 | Package                                                                                                                                    | Description                                      | Latest                                                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -92,17 +120,14 @@
 | [@cdlab996/lowcode-vue-renderer2.7](https://github.com/cdLab996/lowcode-engine-vue2.7/tree/main/packages/vue-renderer)                     | 🏗️ lowcode renderer using Vue2.7 framework        | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-vue-renderer2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-vue-renderer2.7)                     |
 | [@cdlab996/lowcode-vue-simulator-renderer2.7](https://github.com/cdLab996/lowcode-engine-vue2.7/tree/main/packages/vue-simulator-renderer) | 🏗️ lowcode simulator renderer using Vue2.7 engine | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-vue-simulator-renderer2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-vue-simulator-renderer2.7) |
 
-#### 🧩 Plugins & Extensions
+##### 🧩 Plugins & Extensions
 
 | Package                                                                                                                                     | Description                                          | Latest                                                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [@cdlab996/lowcode-engine-ext-vue](https://github.com/cdLab996/lowcode-engine-ext-vue)                                                      | 🕹️ Adapt lowcode-engine-ext to the Vue version.       | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-engine-ext-vue?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-engine-ext-vue)                       |
 | [@cdlab996/plugin-directive-loading](https://github.com/cdLab996/lowcode-engine-plugins/tree/main/packages/plugin-directive-loading)        | 🧩 Vue directive v-loading                            | [![npm version](https://img.shields.io/npm/v/@cdlab996/plugin-directive-loading?logo=npm)](https://www.npmjs.com/package/@cdlab996/plugin-directive-loading)                   |
-| [@cdlab996/lowcode-plugin-manual](https://github.com/cdLab996/lowcode-engine-plugins/tree/main/packages/plugin-manual)                      | 🧩 lowcode product user manual                        | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-manual?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-manual)                         |
-| [@cdlab996/lowcode-plugin-set-doc-url](https://github.com/cdLab996/lowcode-engine-plugins/tree/main/packages/plugin-set-doc-url)            | 🧩 Component material new documentation address       | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-set-doc-url?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-set-doc-url)               |
 | [@cdlab996/lowcode-plugin-vue-code-editor2.7](https://github.com/cdLab996/lowcode-engine-plugins/tree/main/packages/plugin-vue-code-editor) | 🧩 lowcode CodeEditor for Vue 2.7 (Not available yet) | [![npm version](https://img.shields.io/npm/v/@cdlab996/lowcode-plugin-vue-code-editor2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/lowcode-plugin-vue-code-editor2.7) |
 
-#### 🔨 Tools
+##### 🔨 Tools
 
 | Package                                                                                                                              | Description                                               | Latest                                                                                                                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -110,7 +135,7 @@
 | [@cdlab996/create-lowcode2.7](https://github.com/cdLab996/lowcode-engine-tools2.7/blob/main/packages/create-lowcode)                 | 🔨 Scaffold tool for initializing Lowcode projects         | [![npm version](https://img.shields.io/npm/v/@cdlab996/create-lowcode2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/create-lowcode2.7)                 |
 | [@cdlab996/vue-cli-plugin-lowcode2.7](https://github.com/cdLab996/lowcode-engine-tools2.7/blob/main/packages/vue-cli-plugin-lowcode) | 🔨 Development and build tool plugin for Lowcode engine    | [![npm version](https://img.shields.io/npm/v/@cdlab996/vue-cli-plugin-lowcode2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/vue-cli-plugin-lowcode2.7) |
 
-#### 🎨 Materials
+##### 🎨 Materials
 
 | Package                                                                                                                              | Description                                  | Latest                                                                                                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -120,6 +145,8 @@
 | [@cdlab996/element-lowcode-materials2.7](https://github.com/cdLab996/lowcode-engine-materials-vue2.7/tree/main/packages/element)     | 🎨 Element(2.15.13) Materials for Vue2.7      | [![npm version](https://img.shields.io/npm/v/@cdlab996/element-lowcode-materials2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/element-lowcode-materials2.7)     |
 | [@cdlab996/antd-lowcode-materials2.7](https://github.com/cdLab996/lowcode-engine-materials-vue2.7/tree/main/packages/antd)           | 🎨 Ant Design Vue(1.7.8) Materials for Vue2.7 | [![npm version](https://img.shields.io/npm/v/@cdlab996/antd-lowcode-materials2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/antd-lowcode-materials2.7)           |
 | [@cdlab996/vant-lowcode-materials2.7](https://github.com/cdLab996/lowcode-engine-materials-vue2.7/tree/main/packages/vant)           | 🎨 Vant(2.12.54) Materials for Vue2.7         | [![npm version](https://img.shields.io/npm/v/@cdlab996/vant-lowcode-materials2.7?logo=npm)](https://www.npmjs.com/package/@cdlab996/vant-lowcode-materials2.7)           |
+
+</details>
 
 ### 🧰 Toolkit
 
